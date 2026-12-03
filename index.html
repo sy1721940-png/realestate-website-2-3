@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth &amp; Line — Homes for sale and rent</title>
+<meta name="description" content="A small agency with a short list of well-chosen homes. Browse properties for sale and rent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#listings">Skip to listings</a>
+<header class="site-header">
+  <a class="logo" href="#top">Hearth &amp; Line</a>
+  <nav aria-label="Main">
+    <a href="#listings">Properties</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact" class="btn btn-small">Book a viewing</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-copy">
+      <h1>Fewer homes. Chosen with care.</h1>
+      <p>We list a short selection of properties we would live in ourselves, and we answer every question before you ask it.</p>
+    </div>
+    <img class="hero-img" src="assets/hero.svg" alt="Modern two-storey house with large windows">
+    <form class="search" id="search" aria-label="Search properties">
+      <label>Looking to
+        <select id="f-mode"><option value="all">Buy or rent</option><option value="sale">Buy</option><option value="rent">Rent</option></select>
+      </label>
+      <label>Area
+        <select id="f-area"><option value="all">Any area</option></select>
+      </label>
+      <label>Bedrooms
+        <select id="f-beds"><option value="0">Any</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option></select>
+      </label>
+      <button class="btn" type="submit">Show homes</button>
+    </form>
+  </section>
+
+  <section class="section" id="listings">
+    <div class="section-head">
+      <h2>Available now</h2>
+      <p id="count" aria-live="polite"></p>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>No homes match these filters. Try a different area or fewer bedrooms.</p>
+  </section>
+
+  <section class="section split" id="about">
+    <h2>A small agency, by design</h2>
+    <div>
+      <p>Hearth &amp; Line was founded by two agents who were tired of long lists and short answers. We take on a limited number of properties each season so every owner and every buyer gets our full attention.</p>
+      <dl class="stats">
+        <div><dt>Homes sold</dt><dd>412</dd></div>
+        <div><dt>Average days to offer</dt><dd>19</dd></div>
+        <div><dt>Years in business</dt><dd>14</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <h2>What we do</h2>
+    <div class="services">
+      <article><h3>Buying</h3><p>Search, viewings and negotiation, with a written summary after every visit.</p></article>
+      <article><h3>Selling</h3><p>Pricing advice, photography and a viewing schedule that respects your time.</p></article>
+      <article><h3>Renting</h3><p>Vetted tenants for owners, and clear contracts with no hidden fees for renters.</p></article>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div>
+      <h2>Book a viewing</h2>
+      <p>Tell us which home you like and when you are free. We reply within one working day.</p>
+      <p class="details">hello@hearthandline.example<br>+1 (555) 014-2290<br>12 Mercer Street, Suite 4</p>
+    </div>
+    <form id="contact-form" novalidate>
+      <label>Full name<input name="name" required autocomplete="name"></label>
+      <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      <label>Message<textarea name="msg" rows="4" required></textarea></label>
+      <button class="btn" type="submit">Send request</button>
+      <p class="form-msg" id="form-msg" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <span>© 2026 Hearth &amp; Line</span>
+  <span><a href="#top">Back to top</a></span>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
